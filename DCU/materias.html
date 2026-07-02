@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki Académica UVM - Plan de Estudios</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@400;700&family=PT+Sans+Narrow:wght@700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        :root {
+            --uvm-bg: #FAF8F5;
+            --uvm-dark: #1F2937;
+            --uvm-sec: #E9E4DC;
+            --uvm-red: #D32F2F;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background-color: var(--uvm-bg);
+            color: var(--uvm-dark);
+            font-family: 'Roboto', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+
+        .font-h1 { font-family: 'Oxygen', sans-serif; font-size: 36px; font-weight: 700; color: #1F2937; }
+        .font-h2 { font-family: 'Oxygen', sans-serif; font-size: 20px; font-weight: 700; color: #1F2937; margin-bottom: 15px; }
+        .font-body { font-family: 'Roboto', sans-serif; font-size: 16px; line-height: 1.6; }
+
+        .container { max-width: 1280px; margin: 0 auto; padding: 0 20px; width: 100%; }
+        
+        .main-nav { background-color: var(--uvm-dark); color: white; padding: 15px 0; }
+        .main-nav ul { display: flex; gap: 30px; align-items: center; }
+        .main-nav a { display: flex; align-items: center; gap: 8px; font-weight: 500; }
+        .nav-active { color: var(--uvm-red); border-bottom: 2px solid var(--uvm-red); }
+
+        .content-area { padding: 45px 0; display: flex; gap: 30px; }
+        .sidebar { width: 25%; }
+        .main-article { width: 75%; background: white; padding: 40px; border-radius: 8px; border: 1px solid var(--uvm-sec); }
+
+        .sidebar-menu a { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 4px; transition: all 0.2s; }
+        .sidebar-menu a:hover { background: #E0DCD5; }
+        .sidebar-menu a.active { background-color: white; color: var(--uvm-red); border-left: 4px solid var(--uvm-red); font-weight: 600; }
+
+        .grid-subjects { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 20px; }
+        .card { padding: 20px; background: var(--uvm-bg); border-radius: 8px; border-left: 4px solid var(--uvm-sec); }
+    </style>
+</head>
+<body>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul>
+                <li><a href="index.html"><i data-lucide="home" width="16"></i> Inicio</a></li>
+                <li><a href="#"><a href="https://uvm.mx/comunidad-lince/estudiantes" target="_blank">Estudiante</a>
+</a></li>
+                <li><a href="materias_diseno.html" class="nav-active">Materias</a></li>
+                <li><a href="#"><a href="https://uvm.mx/recursos-institucionales" target="_blank">Recursos</a>
+					</a></li>
+                <li><a href="#"><a href="https://bibliotecas.uvmnet.edu/portico/gui/" target="_blank">Biblioteca</a>
+ </a></li>
+        </div>
+    </nav>
+
+    <div class="container content-area">
+        <aside class="sidebar">
+            <div style="background: var(--uvm-sec); padding: 20px; border-radius: 8px;">
+                <h3 class="font-h2">Categorías</h3>
+                <ul class="sidebar-menu font-body">
+                    <li><a href="#"><i data-lucide="user" width="16"></i> Experiencia de Usuario</a></li>
+                    <li><a href="#"><i data-lucide="layout" width="16"></i> Diseño Web</a></li>
+                    <li><a href="#"><i data-lucide="lightbulb" width="16"></i> Design Thinking</a></li>
+                    <li><a href="disenovisual.html"><i data-lucide="palette" width="16"></i> Diseño Visual</a></li>
+                    <li><a href="#"><i data-lucide="network" width="16"></i> Arquitectura de Información</a></li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="main-article">
+            <h1 class="font-h1">Licenciatura en Diseño Digital</h1>
+            <p class="font-body" style="margin-bottom: 30px; color: #4B5563;">
+                Conoce el mapa curricular completo de 9 cuatrimestres para tu formación profesional en la UVM.
+            </p>
+
+            <div class="grid-subjects">
+                <div class="card">
+                    <h2 class="font-h2" style="color: var(--uvm-red);">Cuatrimestre 1</h2>
+                    <ul class="font-body">
+                        <li>• Estrategias de Aprendizaje y Habilidades Digitales</li>
+                        <li>• Iniciación al Dibujo</li>
+                        <li>• Fundamentos del Diseño</li>
+                        <li>• Introducción al Diseño Digital</li>
+                        <li>• Teoría y Manejo del Color</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2 class="font-h2" style="color: var(--uvm-red);">Cuatrimestre 2</h2>
+                    <ul class="font-body">
+                        <li>• Empatía para Resolver</li>
+                        <li>• Arte Digital e Historia del Arte Moderno</li>
+                        <li>• Manipulación Digital</li>
+                        <li>• Geometría del Diseño</li>
+                        <li>• Fundamentos de Tipografía</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2 class="font-h2" style="color: var(--uvm-red);">Cuatrimestre 3</h2>
+                    <ul class="font-body">
+                        <li>• Seminario de Actualización en Diseño</li>
+                        <li>• Fotografía Digital</li>
+                        <li>• Diseño de Imágenes Vectoriales</li>
+                        <li>• Solucionar para Cambiar</li>
+                        <li>• Taller de diseño y composición tipográfica</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2 class="font-h2" style="color: var(--uvm-red);">Cuatrimestre 4</h2>
+                    <ul class="font-body">
+                        <li>• Cultura internacional del trabajo</li>
+                        <li>• Mercadotecnia</li>
+                        <li>• Ilustración Digital</li>
+                        <li>• Seminario de Actualización en Innovación</li>
+                        <li>• Transformar para Impactar</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2 class="font-h2" style="color: var(--uvm-red);">Cuatrimestre 5</h2>
+                    <ul class="font-body">
+                        <li>• Bases metodológicas de la investigación</li>
+                        <li>• Diseñar para Compartir</li>
+                        <li>• Legislación para el Diseño</li>
+                        <li>• Seminario de Actualización en Emprendimiento Social</li>
+                        <li>• Guionismo y Narrativa Audiovisual</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2 class="font-h2" style="color: var(--uvm-red);">Cuatrimestre 6</h2>
+                    <ul class="font-body">
+                        <li>• Diseño de Ediciones Digitales</li>
+                        <li>• Integrar para Masificar</li>
+                        <li>• Diseño Digital Aplicado a la Web</li>
+                        <li>• Elaboración de Guion de Televisión</li>
+                        <li>• Gestión Empresarial y Profesional para el Diseño</li>
+                        <li>• Diseño y Edición Digital de Video</li>
+                        <li>• Fundamentos de la Ciencia de Datos</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2 class="font-h2" style="color: var(--uvm-red);">Cuatrimestre 7</h2>
+                    <ul class="font-body">
+                        <li>• Técnicas de Animación Digital</li>
+                        <li>• Principios y Prácticas del Diseño Interactivo I</li>
+                        <li>• Diseño, Composición y Edición de Audio</li>
+                        <li>• Taller de Creatividad Digital</li>
+                        <li>• Resolver para Escalar</li>
+                        <li>• Fundamentos de la Nube</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2 class="font-h2" style="color: var(--uvm-red);">Cuatrimestre 8</h2>
+                    <ul class="font-body">
+                        <li>• Diseño digital aplicado a la web</li>
+                        <li>• Fundamentos de la Ciencia de Datos</li>
+                        <li>• Taller de Fortalecimiento al Egreso I</li>
+                        <li>• Principios y prácticas del diseño interactivo II</li>
+                        <li>• Principios y Prácticas del Diseño En Movimiento I</li>
+                        <li>• Modelado y Animación 3D</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h2 class="font-h2" style="color: var(--uvm-red);">Cuatrimestre 9</h2>
+                    <ul class="font-body">
+                        <li>• Narrativa con datos</li>
+                        <li>• Programación en Ambientes Web</li>
+                        <li>• Proyecto Audiovisual y Multimedia</li>
+                        <li>• Principios y Prácticas del Diseño En Movimiento II</li>
+                        <li>• Taller de Fortalecimiento al Egreso II</li>
+                        <li>• Taller de Tendencias Disciplinarias</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--uvm-sec);">
+                <p class="font-body" style="font-size: 14px; color: #6B7280;">
+                    *Plan de estudios basado en la oferta ejecutiva actual. Consulta tu portal UVM Lynx para detalles específicos por campus.
+                </p>
+            </div>
+        </main>
+    </div>
+
+    <script>lucide.createIcons();</script>
+</body>
+</html>

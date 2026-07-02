@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki Universitaria - Conocimiento que conecta</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #FAF8F5; }
+        /* Ajuste para el menú que nos compartiste */
+        .main-nav { background-color: #1F2937; color: white; padding: 15px 0; }
+        .main-nav .container { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+        .main-nav ul { display: flex; gap: 30px; list-style: none; align-items: center; }
+        .main-nav a { color: white; text-decoration: none; display: flex; align-items: center; gap: 8px; font-weight: 500; }
+        .main-nav a:hover { color: #D32F2F; }
+    </style>
+</head>
+<body>
+
+    <!-- NUEVO: ENCABEZADO SUPERIOR -->
+    <header class="bg-white border-b border-gray-200 py-4">
+        <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
+            <!-- Logo Area -->
+            <div class="flex items-center gap-3">
+                <img src="imagen123.jpeg" alt="Logo Wiki Universitaria" class="w-12 h-12 object-contain" onerror="this.src='https://placehold.co/48x48/D32F2F/white?text=W'"><a href="https://xn--wikiuvmdiseovisual-x0b.com/index.html"></a>
+                <div>
+                    <h1 class="font-bold text-lg text-gray-900 leading-tight">WIKI<br>UNIVERSITARIA</h1>
+                    <p class="text-xs text-gray-500">Conocimiento que conecta</p>
+                </div>
+            </div>
+            <!-- Search -->
+            <div class="relative w-1/3">
+                <input type="text" placeholder="Buscar en la wiki..." class="w-full pl-4 pr-10 py-2 border border-gray-300 rounded focus:outline-none focus:ring-1 focus:ring-gray-400">
+                <i data-lucide="search" class="absolute right-3 top-2.5 text-gray-400" width="18" height="18"></i>
+            </div>
+            <!-- Right side -->
+            <div class="flex items-center gap-6 text-gray-600 font-medium">
+                <a href="#" class="flex items-center gap-2 text-sm"><i data-lucide="help-circle" width="18"></i> Ayuda</a>
+                <a href="#" class="flex items-center gap-2 text-sm"><i data-lucide="users" width="18"></i> Comunidad</a>
+                <button class="bg-[#D32F2F] text-white px-4 py-2 rounded flex items-center gap-2 text-sm">
+                    <i data-lucide= width="18"></i> <a href="https://xn--wikiuvmdiseovisual-x0b.com/index.html">Regresar</a>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN PRINCIPAL -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul style="font-size: 16px;">
+                <li><a href="index.html"><i data-lucide="home" width="16" height="16"></i> Inicio</a></li>
+                <li><a href="https://uvm.mx/comunidad-lince/estudiantes" target="_blank">Estudiante</a></li>
+                <li><a href="materias.html">Materias</a></li>
+                <li><a href="https://uvm.mx/recursos-institucionales" target="_blank">Recursos</a></li>
+                <li><a href="https://bibliotecas.uvmnet.edu/portico/gui/" target="_blank">Biblioteca</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Header -->
+<main class="max-w-7xl mx-auto px-4 py-16">
+
+    <!-- Título -->
+    <section class="text-center mb-16">
+        <span class="bg-red-600 text-white px-5 py-2 rounded-full text-sm font-semibold">
+        &nbsp; </span>
+
+        <h1 class="text-5xl font-bold text-[#1F2937] mt-6 mb-6">
+      Diseño de Navegación&nbsp;&nbsp; </h1>
+
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+          Conoce los proyectos desarrollados por los diferentes equipos sobre
+            Design Thinking.
+      </p>
+    </section>
+
+<!-- Cards -->
+<section class="py-12">
+
+    <h2 class="text-3xl font-bold text-center mb-3">
+        Equipos de trabajo
+    </h2>
+
+    <p class="text-center text-gray-500 mb-12">
+        Selecciona un equipo para conocer su proyecto.
+    </p>
+
+    <div class="max-w-screen-xl mx-auto px-8">
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+
+            <!-- CARD 01 -->
+            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden">
+                <img src="imagen 1.png" alt="Proyecto 1" class="w-full">
+
+                <div class="p-6">
+                    <span class="text-red-600 font-bold text-lg">
+                        01
+                    </span>
+
+                    <h3 class="text-3xl font-bold mt-3">
+                        AUTORES
+                    </h3>
+
+                    <p class="text-gray-600 mt-4 text-lg leading-relaxed">
+                      Daria Valeria Ramón Caballero / Raúl Alejandro Rodríguez Aguirre
+                  </p>
+
+                    <a href="https://daria240700.github.io/Disenodenavegacion/
+"
+                       class="mt-6 inline-block bg-red-600 text-white px-6 py-3 rounded-lg hover:bg-red-700 transition">
+                        Ver proyecto →
+                    </a>
+                </div>
+            </div>
+
+            <!-- CARD 02 -->
+            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden">
+                <img src="imagen 3.png" alt="Proyecto 2" class="w-full">
+
+                <div class="p-6">
+                    <span class="text-red-600 font-bold text-lg">
+                        02
+                    </span>
+
+                    <h3 class="text-3xl font-bold mt-3">
+                        AUTORES
+                    </h3>
+
+                    <p class="text-gray-600 mt-4 text-lg leading-relaxed">
+                      Paulina Michelle Pichardo Darling / Alan Javier Ricaño Espinoza
+                  </p>
+
+                    <a href="https://a100243744myuvmedumx-cell.github.io/wiki-diseno-navegacion/
+"
+                       class="mt-6 inline-block bg-red-600 text-white px-6 py-3 rounded-lg hover:bg-red-700 transition">
+                        Ver proyecto →
+                    </a>
+                </div>
+            </div>
+
+            <!-- CARD 03 -->
+            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden">
+                <img src="imagen 2.png" alt="Proyecto 3" class="w-full">
+
+                <div class="p-6">
+                    <span class="text-red-600 font-bold text-lg">
+                        03
+                    </span>
+
+                    <h3 class="text-3xl font-bold mt-3">
+                        AUTORES
+                    </h3>
+
+                    <p class="text-gray-600 mt-4 text-lg leading-relaxed">
+                      Danae Nahomy Nava Zavala / Melanie Sharar Presa
+                  </p>
+
+                    <a href="https://danaenahomynavazavala-svg.github.io/lynxe-wiki/
+"
+                       class="mt-6 inline-block bg-red-600 text-white px-6 py-3 rounded-lg hover:bg-red-700 transition">
+                        Ver proyecto →
+                    </a>
+                </div>
+            </div>
+
+            <!-- CARD 04 -->
+            <div class="bg-white rounded-xl shadow-lg hover:shadow-xl transition overflow-hidden">
+                <img src="imagen 1.png" width="1375" height="1144" alt=""/>
+<div class="p-6">
+              <span class="text-red-600 font-bold text-lg">
+                  04
+              </span>
+
+              <h3 class="text-3xl font-bold mt-3">
+                        AUTORES
+                    </h3>
+
+                    <p class="text-gray-600 mt-4 text-lg leading-relaxed">
+                      Emilia Yozadara Alcántar Hernández / Paulina Maldonado Gutiérrez
+                  </p>
+
+                    <a href="https://yoshidara.github.io/
+"
+                       class="mt-6 inline-block bg-red-600 text-white px-6 py-3 rounded-lg hover:bg-red-700 transition">
+                        Ver proyecto →
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+</div></main>
+    <footer class="bg-[#1F2937] text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+            <div class="font-bold">WIKI UNIVERSITARIA</div>
+            <div class="flex gap-6 text-gray-300">
+                <a href="#">Acerca de</a>
+                <a href="#">Política de privacidad</a>
+                <a href="#">Términos de uso</a>
+                <a href="#">Contacto</a>
+            </div>
+            <div class="text-gray-500">© 2025 Wiki Universitaria. Todos los derechos reservados.</div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

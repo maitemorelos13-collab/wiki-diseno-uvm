@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Thinking - Wiki Universitaria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #FAF8F5; }
+        /* Ajuste para el menú que nos compartiste */
+        .main-nav { background-color: #1F2937; color: white; padding: 15px 0; }
+        .main-nav .container { max-width: 1280px; margin: 0 auto; padding: 0 20px; }
+        .main-nav ul { display: flex; gap: 30px; list-style: none; align-items: center; }
+        .main-nav a { color: white; text-decoration: none; display: flex; align-items: center; gap: 8px; font-weight: 500; }
+        .main-nav a:hover { color: #D32F2F; }
+    </style>
+</head>
+<body>
+
+    <!-- ENCABEZADO SUPERIOR -->
+    <header class="bg-white border-b border-gray-200 py-4">
+        <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
+            <!-- Logo Area -->
+            <div class="flex items-center gap-3">
+                <img src="imagen123.jpeg" alt="Logo Wiki Universitaria" class="w-12 h-12 object-contain" onerror="this.src='https://placehold.co/48x48/D32F2F/white?text=W'">
+                <div>
+                    <h1 class="font-bold text-lg text-gray-900 leading-tight">WIKI<br>UNIVERSITARIA</h1>
+                    <p class="text-xs text-gray-500">Conocimiento que conecta</p>
+                </div>
+            </div>
+            <!-- Search -->
+            <div class="relative w-1/3">
+                <label for="site-search" class="sr-only">Buscar en la wiki</label>
+                <input id="site-search" type="text" placeholder="Buscar en la wiki..." class="w-full pl-4 pr-10 py-2 border border-gray-300 rounded focus:outline-none focus:ring-1 focus:ring-gray-400">
+                <i data-lucide="search" class="absolute right-3 top-2.5 text-gray-400" width="18" height="18" aria-hidden="true"></i>
+            </div>
+            <!-- Right side -->
+            <div class="flex items-center gap-6 text-gray-600 font-medium">
+                <a href="#" class="flex items-center gap-2 text-sm"><i data-lucide="help-circle" width="18" aria-hidden="true"></i> Ayuda</a>
+                <a href="#" class="flex items-center gap-2 text-sm"><i data-lucide="users" width="18" aria-hidden="true"></i> Comunidad</a>
+                <button class="bg-[#D32F2F] text-white px-4 py-2 rounded flex items-center gap-2 text-sm" type="button">
+                    <i data-lucide="user" width="18" aria-hidden="true"></i> Ingresar
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- MENÚ DE NAVEGACIÓN PRINCIPAL -->
+    <nav class="main-nav" aria-label="Navegación principal">
+        <div class="container">
+            <ul style="font-size: 16px;">
+                <li><a href="index.html"><i data-lucide="home" width="16" height="16" aria-hidden="true"></i> Inicio</a></li>
+                <li><a href="https://uvm.mx/comunidad-lince/estudiantes" target="_blank" rel="noopener noreferrer">Estudiante</a></li>
+                <li><a href="materias.html">Materias</a></li>
+                <li><a href="https://uvm.mx/recursos-institucionales" target="_blank" rel="noopener noreferrer">Recursos</a></li>
+                <li><a href="https://bibliotecas.uvmnet.edu/portico/gui/" target="_blank" rel="noopener noreferrer">Biblioteca</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO DEL TEMA -->
+        <section class="max-w-7xl mx-auto px-4 py-16 flex flex-col md:flex-row items-center justify-between gap-10">
+            <div class="max-w-2xl">
+                <h2 class="text-5xl font-bold text-[#1F2937] mb-6 leading-tight">Design Thinking</h2>
+                <div class="space-y-5 text-xl text-gray-600 mb-8">
+                    <p>
+                        Explora los proyectos desarrollados por los equipos sobre Design Thinking.
+                    </p>
+                </div>
+                <a href="#equipos" class="bg-[#D32F2F] text-white px-8 py-3 rounded text-lg font-semibold inline-flex items-center gap-2">
+                    <i data-lucide="users" aria-hidden="true"></i> Ver equipos
+                </a>
+            </div>
+            <div class="hidden md:block">
+                <img src="img/DT.png" alt="Ilustración sobre Design Thinking" class="w-full max-w-sm rounded-lg shadow-xl border-4 border-white">
+            </div>
+        </section>
+
+        <!-- EQUIPOS PARTICIPANTES -->
+        <section id="equipos" class="max-w-7xl mx-auto px-4 py-12">
+            <h2 class="text-2xl font-bold text-[#1F2937] mb-6">Equipos participantes</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <!-- Equipo 1 -->
+                <article class="bg-white p-6 border rounded shadow-sm hover:shadow-md transition">
+                    <i data-lucide="users" class="text-[#D32F2F] mb-4" aria-hidden="true"></i>
+                    <h3 class="font-bold text-lg text-[#1F2937] mb-4">Pareja 3</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-3">Integrantes</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>Mitzy Gomez Rivera&nbsp;&nbsp;</li>
+                    </ul>
+                    <a href="https://desingthinking.netlify.app/" target="_blank" rel="noopener noreferrer" class="bg-[#D32F2F] text-white px-4 py-2 rounded inline-flex items-center gap-2 text-sm font-semibold">
+                        <i data-lucide="external-link" width="18" aria-hidden="true"></i> Ver proyecto
+                    </a>
+                </article>
+
+                <!-- Equipo 2 -->
+                <article class="bg-white p-6 border rounded shadow-sm hover:shadow-md transition">
+                    <i data-lucide="users" class="text-[#D32F2F] mb-4" aria-hidden="true"></i>
+                    <h3 class="font-bold text-lg text-[#1F2937] mb-4">Pareja 16&nbsp;</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-3">Integrantes</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>Sarah Enif Rosas Mendoza</li>
+                    </ul>
+                    <a href="https://desingthinking.netlify.app/" target="_blank" rel="noopener noreferrer" class="bg-[#D32F2F] text-white px-4 py-2 rounded inline-flex items-center gap-2 text-sm font-semibold">
+                        <i data-lucide="external-link" width="18" aria-hidden="true"></i> Ver proyecto
+                    </a>
+                </article>
+
+                <!-- Equipo 3 -->
+                <article class="bg-white p-6 border rounded shadow-sm hover:shadow-md transition">
+                    <i data-lucide="users" class="text-[#D32F2F] mb-4" aria-hidden="true"></i>
+                    <h3 class="font-bold text-lg text-[#1F2937] mb-4">Pareja 19</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-3">Integrantes</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>Maria Fernanda Diaz Meza</li>
+                        <li>Karla Maria Giron Renner</li>
+                    </ul>
+                    <a href="https://hilarious-salamander-0c5916.netlify.app/#" target="_blank" rel="noopener noreferrer" class="bg-[#D32F2F] text-white px-4 py-2 rounded inline-flex items-center gap-2 text-sm font-semibold">
+                        <i data-lucide="external-link" width="18" aria-hidden="true"></i> Ver proyecto
+                    </a>
+                </article>
+
+                <!-- Equipo 4 -->
+                <article class="bg-white p-6 border rounded shadow-sm hover:shadow-md transition">
+                    <i data-lucide="users" class="text-[#D32F2F] mb-4" aria-hidden="true"></i>
+                    <h3 class="font-bold text-lg text-[#1F2937] mb-4">Pareja 26</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-3">Integrantes</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>Ana Fernanda Vicente Montero&nbsp;&nbsp;</li>
+                        <li>Blanca Flor Aguilar Gutierrez</li>
+                    </ul>
+                    <a href="https://thinkingdesign.infinityfree.me/?i=2" target="_blank" rel="noopener noreferrer" class="bg-[#D32F2F] text-white px-4 py-2 rounded inline-flex items-center gap-2 text-sm font-semibold">
+                        <i data-lucide="external-link" width="18" aria-hidden="true"></i> Ver proyecto
+                    </a>
+                </article>
+
+                <!-- Equipo 5 -->
+                <article class="bg-white p-6 border rounded shadow-sm hover:shadow-md transition">
+                    <i data-lucide="users" class="text-[#D32F2F] mb-4" aria-hidden="true"></i>
+                    <h3 class="font-bold text-lg text-[#1F2937] mb-4">Pareja 27</h3>
+                    <p class="text-sm font-semibold text-gray-700 mb-3">Integrantes</p>
+                    <ul class="space-y-2 text-sm text-gray-600 mb-6">
+                        <li>Francis Sofia Cuellar Dueñas</li>
+                        <li>Frida Mejia Kuri</li>
+                    </ul>
+                    <a href="https://fscuedue-ui.github.io/design-thinking/" target="_blank" rel="noopener noreferrer" class="bg-[#D32F2F] text-white px-4 py-2 rounded inline-flex items-center gap-2 text-sm font-semibold">
+                        <i data-lucide="external-link" width="18" aria-hidden="true"></i> Ver proyecto
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- REGRESO A LA WIKI PRINCIPAL -->
+        <section class="max-w-7xl mx-auto px-4 py-12 text-center">
+            <a href="index.html" class="bg-[#D32F2F] text-white px-8 py-3 rounded text-lg font-semibold inline-flex items-center gap-2">
+                <i data-lucide="arrow-left" aria-hidden="true"></i> Volver a la Wiki Principal
+            </a>
+        </section>
+    </main>
+
+    <footer class="bg-[#1F2937] text-white py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+            <div class="font-bold">WIKI UNIVERSITARIA</div>
+            <div class="flex gap-6 text-gray-300">
+                <a href="#">Acerca de</a>
+                <a href="#">Política de privacidad</a>
+                <a href="#">Términos de uso</a>
+                <a href="#">Contacto</a>
+            </div>
+            <div class="text-gray-500">© 2025 Wiki Universitaria. Todos los derechos reservados.</div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

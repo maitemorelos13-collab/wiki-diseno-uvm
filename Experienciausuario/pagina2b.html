@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wiki Académica UVM - Diseño Visual</title>
+    
+    <!-- Google Fonts importadas según el manual de marca (PDF) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@400;700&family=PT+Sans+Narrow:wght@700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- CÓDIGO CSS PARA DREAMWEAVER -->
+    <style>
+        /* 1. VARIABLES GLOBALES (Colores UVM) */
+        :root {
+            --uvm-bg: #FAF8F5;       /* Beige Cálido - Fondo Principal */
+            --uvm-dark: #1F2937;     /* Azul Noche - Textos y Header/Footer */
+            --uvm-sec: #E9E4DC;      /* Beige Medio - Zonas de descanso/Tarjetas */
+            --uvm-red: #D32F2F;      /* Rojo Institucional - Botones y Acentos */
+        }
+
+        /* 2. RESET Y ESTILOS BASE */
+          * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--uvm-bg);
+            color: var(--uvm-dark);
+            font-family: 'Roboto', sans-serif;
+            font-weight: 400;
+            line-height: 1.8;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color 0.3s ease;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* 3. CLASES TIPOGRÁFICAS (Basadas en el PDF) */
+        .font-display { 
+            font-family: 'PT Sans Narrow', sans-serif; 
+            font-weight: 700; 
+            letter-spacing: -0.5px;
+            line-height: 1.2;
+            font-size: 56px;
+        }
+        
+        .font-h1 { 
+            font-family: 'Oxygen', sans-serif; 
+            font-weight: 700; 
+            letter-spacing: -0.3px;
+            line-height: 1.3;
+            font-size: 36px;
+        }
+        
+        .font-h2 { 
+            font-family: 'Oxygen', sans-serif; 
+            font-weight: 400; 
+            line-height: 1.4;
+            font-size: 28px;
+        }
+        
+        .font-intro { 
+            font-family: 'Roboto', sans-serif; 
+            font-weight: 500; 
+            line-height: 1.7;
+            font-size: 22px;
+        }
+        
+        .font-body { 
+            font-size: 18px;
+        }
+        
+        .font-small { 
+            font-family: 'Roboto', sans-serif; 
+            font-weight: 300; 
+            letter-spacing: 0.2px;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        /* 4. ESTRUCTURA Y LAYOUT */
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+            width: 100%;
+        }
+
+        /* Cabecera (Header) */
+        .site-header {
+            padding: 30px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 24px;
+        }
+
+        .header-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            width: 25%;
+        }
+
+        .logo-box {
+            width: 48px;
+            height: 48px;
+            background-color: var(--uvm-dark);
+            color: var(--uvm-bg);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header-title {
+            width: 50%;
+            text-align: center;
+            text-transform: uppercase;
+        }
+
+        .header-search {
+            width: 25%;
+            display: flex;
+            justify-content: flex-end;
+            position: relative;
+        }
+
+        .search-input {
+            width: 100%;
+            max-width: 250px;
+            background-color: var(--uvm-sec);
+            border: none;
+            border-radius: 4px;
+            padding: 10px 15px 10px 40px;
+            font-family: 'Roboto', sans-serif;
+            color: var(--uvm-dark);
+        }
+
+        .search-input:focus {
+            outline: 2px solid var(--uvm-red);
+        }
+
+        .search-icon {
+            position: absolute;
+            left: calc(100% - 240px); /* Ajuste basado en max-width */
+            top: 10px;
+            color: rgba(31, 41, 55, 0.6);
+        }
+
+        /* Banner */
+        .banner {
+            background-color: var(--uvm-sec);
+            padding: 45px 0;
+            border-top: 1px solid rgba(31, 41, 55, 0.1);
+            border-bottom: 1px solid rgba(31, 41, 55, 0.1);
+        }
+
+        .banner .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .banner-text {
+            width: 65%;
+        }
+
+        .banner-text h2 {
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .banner-image {
+            width: 35%;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .banner-image img {
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            max-height: 160px;
+            object-fit: cover;
+            border-bottom: 4px solid var(--uvm-red);
+            filter: grayscale(100%);
+            opacity: 0.9;
+        }
+
+        /* Navegación Principal */
+        .main-nav {
+            background-color: var(--uvm-dark);
+            color: var(--uvm-bg);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .main-nav ul {
+            display: flex;
+            gap: 30px;
+            padding: 15px 0;
+        }
+
+        .main-nav a:hover {
+            color: var(--uvm-red);
+        }
+
+        .nav-active {
+            color: var(--uvm-red);
+            border-bottom: 2px solid var(--uvm-red);
+            padding-bottom: 4px;
+        }
+
+        /* Área de Contenido (Sidebar + Main) */
+        .content-area {
+            flex-grow: 1;
+            padding: 45px 0;
+        }
+
+        .content-area .container {
+            display: flex;
+            gap: 30px;
+        }
+
+        /* Menú Lateral (Categorías) */
+        .sidebar {
+            width: 25%;
+        }
+
+        .sidebar-box {
+            background-color: var(--uvm-sec);
+            padding: 24px;
+            border-radius: 8px;
+            position: sticky;
+            top: 90px;
+        }
+
+        .sidebar-box h3 {
+            border-bottom: 1px solid rgba(31, 41, 55, 0.2);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        .sidebar-menu li {
+            margin-bottom: 10px;
+        }
+
+        .sidebar-menu a {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 10px;
+            border-radius: 4px;
+        }
+
+        .sidebar-menu a:hover {
+            background-color: var(--uvm-bg);
+            color: var(--uvm-red);
+        }
+
+        .sidebar-menu a.active {
+            background-color: var(--uvm-bg);
+            color: var(--uvm-red);
+            border-left: 4px solid var(--uvm-red);
+            font-weight: 500;
+        }
+
+        /* Artículo Principal */
+        .main-article {
+            width: 75%;
+            background-color: #FFFFFF;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border: 1px solid var(--uvm-sec);
+        }
+
+        .breadcrumbs {
+            color: rgba(31, 41, 55, 0.6);
+            margin-bottom: 24px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .breadcrumbs .current {
+            color: var(--uvm-red);
+        }
+
+        .main-article h1 { margin-bottom: 24px; }
+        .main-article .intro-text { margin-bottom: 32px; }
+        
+        .article-image {
+            margin-bottom: 40px;
+        }
+        
+        .article-image img {
+            border-radius: 4px;
+            border: 1px solid var(--uvm-sec);
+        }
+
+        .article-image figcaption {
+            text-align: center;
+            margin-top: 12px;
+            color: rgba(31, 41, 55, 0.7);
+        }
+
+        .main-article h2 { margin-bottom: 16px; margin-top: 32px; }
+        .main-article p { margin-bottom: 20px; }
+        
+        .article-list {
+            padding-left: 24px;
+            margin-bottom: 40px;
+            list-style: disc;
+        }
+
+        .article-list li {
+            margin-bottom: 12px;
+        }
+
+        /* Elementos Audiovisuales */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* Ratio 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 8px;
+            background-color: var(--uvm-sec);
+            margin-bottom: 12px;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Botones */
+        .actions-bar {
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid var(--uvm-sec);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .btn {
+            padding: 12px 24px;
+            border-radius: 4px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: none;
+            font-family: 'Roboto', sans-serif;
+            font-weight: 500;
+            font-size: 16px;
+            transition: background-color 0.3s;
+        }
+
+        .btn-primary {
+            background-color: var(--uvm-red);
+            color: var(--uvm-bg);
+            box-shadow: 0 2px 4px rgba(211, 47, 47, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: #b72727;
+        }
+
+        .btn-secondary {
+            background-color: var(--uvm-sec);
+            color: var(--uvm-dark);
+        }
+
+        .btn-secondary:hover {
+            background-color: #d6cfc5;
+        }
+
+        /* Referencias */
+        .references {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid var(--uvm-sec);
+            color: rgba(31, 41, 55, 0.7);
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--uvm-dark);
+            color: var(--uvm-bg);
+            padding: 50px 0 20px;
+            margin-top: auto;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            border-bottom: 1px solid rgba(250, 248, 245, 0.2);
+            padding-bottom: 30px;
+            margin-bottom: 24px;
+        }
+
+        .footer-grid h4 {
+            color: var(--uvm-bg);
+            margin-bottom: 16px;
+        }
+
+        .footer-grid ul li {
+            margin-bottom: 8px;
+            color: var(--uvm-sec);
+        }
+
+        .footer-grid a:hover {
+            color: var(--uvm-red);
+        }
+
+        .footer-bottom {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--uvm-sec);
+        }
+
+        .footer-copy {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .footer-icon {
+            width: 32px;
+            height: 32px;
+            background-color: var(--uvm-bg);
+            color: var(--uvm-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 16px;
+        }
+
+        .footer-links span:hover {
+            color: white;
+            cursor: pointer;
+        }
+
+        /* 5. RESPONSIVE (Medias Queries para Móviles) */
+        @media (max-width: 768px) {
+            .font-display { font-size: 40px; }
+            .font-h1 { font-size: 28px; }
+            .font-h2 { font-size: 22px; }
+            .font-intro { font-size: 18px; }
+            .font-body { font-size: 16px; }
+
+            .site-header { flex-direction: column; text-align: center; }
+            .header-logo, .header-title, .header-search { width: 100%; justify-content: center; }
+            .search-icon { left: 10px; }
+            
+            .banner .container { flex-direction: column; text-align: center; }
+            .banner-text, .banner-image { width: 100%; justify-content: center; }
+
+            .main-nav ul { flex-wrap: wrap; justify-content: center; gap: 15px; }
+
+            .content-area .container { flex-direction: column; }
+            .sidebar, .main-article { width: 100%; }
+            .sidebar-box { position: static; margin-bottom: 20px; }
+
+            .actions-bar { flex-direction: column; gap: 15px; }
+            .btn { width: 100%; justify-content: center; }
+
+            .footer-grid { grid-template-columns: 1fr; text-align: center; }
+            .footer-bottom { flex-direction: column; gap: 15px; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HEADER ROW (Logo, Nombre de la Wiki, Buscador) -->
+    <header class="site-header container">
+        <div class="header-logo">
+            <div class="logo-box">
+                <i data-lucide="book-open" width="24" height="24"></i>
+            </div>
+            <span class="font-display" style="font-size: 24px; letter-spacing: 0;">UVM LYNX</span>
+        </div>
+
+        <div class="header-title">
+            <h1 class="font-display" style="font-size: 32px;">Wiki Académica</h1>
+        </div>
+
+        <div class="header-search">
+            <input type="text" placeholder="Buscar temas..." class="search-input">
+            <i data-lucide="search" class="search-icon" width="20" height="20"></i>
+        </div>
+    </header>
+
+    <!-- 2. BANNER -->
+    <section class="banner">
+        <div class="container">
+            <div class="banner-text">
+                <h2 class="font-display">DISEÑO VISUAL</h2>
+                <p class="font-intro">Descubre los fundamentos estéticos y funcionales para crear interfaces de impacto.</p>
+            </div>
+            <div class="banner-image">
+                <img src="banner2.png" alt="Banner de Diseño">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. MENÚ DE NAVEGACIÓN PRINCIPAL -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="font-intro" style="font-size: 16px;">
+                <li><a href="index.html" style="display: flex; align-items: center; gap: 8px;"><i data-lucide="home" width="16" height="16"></i> Inicio</a></li>
+                <li><a href="#"><a href="https://uvm.mx/comunidad-lince/estudiantes" target="_blank">Estudiante</a>
+</a></li>
+                <li><a href="materias.html">Materias</a></li>
+                <li><a href="#"><a href="https://uvm.mx/recursos-institucionales" target="_blank">Recursos</a>
+					</a></li>
+                <li><a href="#"><a href="https://bibliotecas.uvmnet.edu/portico/gui/" target="_blank">Biblioteca</a>
+ </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 4. CONTENEDOR PRINCIPAL (Categorías + Contenido) -->
+    <div class="content-area">
+      <div class="container">
+            
+            <!-- Categorías (Barra Lateral) -->
+        <aside class="sidebar">
+                <div class="sidebar-box">
+                    <h3 class="font-h2">Categorías</h3>
+                    <ul class="sidebar-menu font-body">
+                        <li>
+                            <a href="#">
+                                <i data-lucide="users" width="20" height="20"></i> Experiencia de Usuario
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i data-lucide="layout" width="20" height="20"></i> Diseño Web
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i data-lucide="lightbulb" width="20" height="20"></i> Design Thinking
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#" class="active font-intro">
+                                <i data-lucide="palette" width="20" height="20"></i> Diseño Visual
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <i data-lucide="network" width="20" height="20"></i> Arquitectura de Información
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+          </aside>
+
+          <!-- Contenido Principal -->
+          <main class="main-article">
+                
+              <!-- Etiqueta de Migas de pan (Breadcrumbs) -->
+              <div class="breadcrumbs font-small">
+                  Inicio <i data-lucide="chevron-right" width="16" height="16"></i> <span class="current">Diseño Visual</span>
+              </div>
+
+              <!-- Head 1 -->
+              <h1 class="font-h1">Principios del Diseño</h1>
+                
+              <!-- Párrafo Introductorio -->
+              <p class="font-intro intro-text">
+                Los principios del diseño son las reglas que dictan cómo organizar los elementos visuales para crear composiciones equilibradas, jerárquicas y efectivas.
+            </p>
+
+              <!-- Imagen principal del artículo -->
+              <figure class="article-image">
+                  <img src="Principios del Diseno.png" alt="Principios del Diseño">
+                  <figcaption class="font-small"></figcaption>
+              </figure>
+
+              <!-- Head 2 -->
+              <h2 class="font-h2">Elementos básicos del diseño</h2>
+                
+              <!-- Cuerpo del texto -->
+              <div class="font-body">
+                <p>&nbsp;
+                   </p>
+                    
+                  <ul class="article-list">
+                      <li><strong>Equilibrio</strong><strong>:</strong> La distribución del peso visual en la composición, ya sea simétrico o asimétrico.</li>
+                      <li><strong>Jerarquía</strong><strong>: </strong>Guía al ojo del usuario a través de los elementos más importantes mediante el tamaño, color o posición.</li>
+                      <li><strong>Contraste:</strong> Diferenciación entre elementos para resaltar información o crear interés visual.</li>
+                      <li><strong>Repetición:</strong> Uso consistente de elementos visuales para crear un sentido de unidad y cohesión.</li>
+					  <li><strong>Proximidad:</strong> Agrupación de elementos relacionados para indicar que pertenecen a la misma categoría lógica.</li>
+                  </ul>
+              </div>
+
+            <div style="margin-top: 30px; border-top: 1px solid #E9E4DC; padding-top: 20px; text-align: center;">
+    <h2 class="font-h2" style="margin-bottom: 15px;">Escucha el Podcast</h2>
+    <a href="https://music.youtube.com/watch?v=wWNyT51uwLE" target="_blank" 
+       class="btn" style="background-color: #D32F2F; color: white; padding: 12px 24px; border-radius: 4px; display: inline-block; font-weight: bold;">
+       <i data-lucide="headphones" style="vertical-align: middle; margin-right: 8px;"></i> Escuchar en YouTube Music
+    </a>
+</div>
+    
+    <p class="font-small" style="margin-top: 10px; color: #6B7280;">
+        PODCAST 05 - ¿Qué son los PRINCIPIOS de DISEÑO? | Píldoras UX.
+    </p>
+</div>
+
+             <!-- Botón de acción (Botón Primario y Secundario) -->
+                <div class="actions-bar">
+                   
+                     
+   <a href="Diseñovisual.html" class="btn btn-secondary" style="margin-left: 60px;">Atrás</a>
+
+          </button>
+                </div>
+
+              <!-- Detalles pequeños (Cita/Referencias) -->
+              <div class="references font-small">
+            Fuente: Interaction Design Foundation. (2025). Visual Design. 10 minutos de lectura. Editado por el Equipo 1-Pareja 8- Diseño Visual </div>
+
+          </main>
+        </div>
+    </div>
+
+    <!-- 5. y 6. FOOTER (Menú, Recursos, Legales, Derechos) -->
+    <footer class="site-footer">
+        <div class="container">
+            
+            <!-- 5. Menú | Recursos | Legales -->
+            <div class="footer-grid font-body" style="font-size: 16px;">
+                <div>
+                    <h4 class="font-h2" style="font-size: 20px;">Menú</h4>
+                    <ul class="font-small">
+                        <li><a href="#">Inicio</a></li>
+                        <li><a href="#">Acerca de la Wiki</a></li>
+                        <li><a href="#">Comunidad Universitaria</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-h2" style="font-size: 20px;">Recursos</h4>
+                    <ul class="font-small">
+                        <li><a href="#">Guías de estudio</a></li>
+                        <li><a href="#">Glosarios</a></li>
+                        <li><a href="#">Material Multimedia</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-h2" style="font-size: 20px;">Legales</h4>
+                    <ul class="font-small">
+                        <li><a href="#">Aviso de Privacidad</a></li>
+                        <li><a href="#">Términos de uso</a></li>
+                        <li><a href="#">Código de ética UVM</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 6. Derechos -->
+            <div class="footer-bottom font-small">
+                <div class="footer-copy">
+                    <div class="footer-icon">
+                        <i data-lucide="book-open" width="16" height="16"></i>
+                    </div>
+                    <span>@ 2026 Wiki Académica UVM. Proyecto Integrador</span>
+                </div>
+                <div class="footer-links">
+                    <span>Derechos Reservados</span>
+                    <span>Equipo 1-P8</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para renderizar los iconos de Lucide -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
